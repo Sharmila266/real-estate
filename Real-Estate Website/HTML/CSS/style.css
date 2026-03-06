@@ -1,0 +1,146 @@
+body {
+font-family: 'Segoe UI', sans-serif;
+}
+
+.hero {
+background: url('/HTML/CSS/IMAGES/homeimg.jpg') center/cover no-repeat;
+height: 90vh;
+display: flex;
+align-items: center;
+}
+
+.hero h1 {
+font-size: 3rem;
+}
+
+.search-box input {
+border-radius: 30px;
+padding: 10px 20px;
+}
+
+.property-card {
+transition: 0.3s;
+box-shadow: 0 10px 25px #726f6fd7;
+}
+
+.property-card:hover {
+transform: translateY(-8px);
+box-shadow: 0 10px 25px #726f6fd7;
+}
+
+.feature-icon {
+font-size: 40px;
+color: #0d6efd;
+margin-bottom: 15px;
+}
+
+footer {
+margin-top: 50px;
+background-color: black;
+color: white;
+}
+.property-hero img{
+width:100%;
+height:400px;
+object-fit:cover;
+border-radius:12px;
+}
+
+.price{
+font-size:28px;
+font-weight:700;
+}
+
+.overview-box{
+background:#f8f9fa;
+padding:20px;
+border-radius:10px;
+}
+
+.amenities li{
+list-style:none;
+margin-bottom:10px;
+}
+
+.amenities i{
+color:#0d6efd;
+margin-right:8px;
+}
+
+.map-container iframe{
+width:100%;
+height:350px;
+border-radius:12px;
+border:0;
+}
+.agent-img{
+width:100px;
+height:100px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:10px;
+}
+
+.agent-card{
+text-align:center;
+transition:0.3s;
+}
+
+.agent-card:hover{
+transform:translateY(-6px);
+}
+
+.search-section input,
+.search-section select{
+border-radius:8px;
+}
+.about-section{
+padding:60px 0;
+box-shadow: 5px 10px 15px #726f6fd7;
+margin: 20px;
+}
+
+.about-section h3{
+font-weight:700;
+margin-bottom:20px;
+}
+
+.about-section p{
+color:#555;
+line-height:1.7;
+}
+
+.section-title{
+margin-top:40px;
+font-weight:600;
+}
+
+.value-list li{
+margin-bottom:8px;
+}
+
+.value-list i{
+color:#0d6efd;
+margin-right:6px;
+}
+.contact-section{
+padding:60px 0;
+}
+
+.contact-form input,
+.contact-form textarea{
+border-radius:8px;
+}
+
+.map-container iframe{
+width:100%;
+height:350px;
+border:0;
+border-radius:10px;
+}
+
+.office-box{
+background:#f8f9fa;
+padding:20px;
+border-radius:10px;
+}

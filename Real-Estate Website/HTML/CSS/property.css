@@ -1,0 +1,94 @@
+body{
+background:#f5f6f8;
+font-family:Arial;
+}
+
+/* Navbar */
+
+.navbar-brand{
+font-weight:bold;
+}
+
+.view-btn{
+background:#2f6fed;
+color:white;
+border-radius:8px;
+padding:8px 18px;
+}
+
+/* Filters */
+
+.filter-bar{
+margin-top:30px;
+}
+
+.filter-bar select{
+border-radius:8px;
+padding:8px 15px;
+margin-right:10px;
+}
+
+/* Cards */
+
+.property-card{
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.property-card:hover{
+transform:translateY(-5px);
+}
+
+.property-card img{
+height:200px;
+object-fit:cover;
+}
+
+.price{
+font-weight:bold;
+font-size:18px;
+}
+
+.property-info{
+color:gray;
+}
+
+/* Pagination */
+
+.pagination .page-link{
+border:none;
+color:black;
+}
+
+.pagination .active .page-link{
+background:#2f6fed;
+border-radius:50%;
+color:white;
+}
+
+/* Footer */
+
+footer{
+margin-top:80px;
+background:black;
+padding:40px;
+text-align:center;
+}
+
+footer a{
+margin:0 20px;
+text-decoration:none;
+color:white;
+}
+
+@media(max-width:768px){
+
+.filter-bar{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+}
+
+}

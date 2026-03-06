@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rent Homes | FindHome</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+<div class="container">
+<a class="navbar-brand fw-bold" href="index.html">FindHome</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navmenu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+<li class="nav-item"><a class="nav-link" href="buy.html">Buy</a></li>
+<li class="nav-item"><a class="nav-link active" href="rent.html">Rent</a></li>
+<li class="nav-item"><a class="nav-link" href="agent.html">Agent</a></li>
+<li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+</ul>
+
+<a href="details.html" class="btn btn-primary ms-3">View Properties</a>
+</div>
+</div>
+</nav>
+
+<!-- Header -->
+<section class="bg-light py-4">
+<div class="container">
+<h3>Rent a Home</h3>
+<p class="text-muted">Find rental properties in your desired location.</p>
+
+<div class="row g-2 mt-3">
+<div class="col-md-6">
+<input type="text" class="form-control" placeholder="Search by city, address or ZIP code">
+</div>
+<div class="col-md-6 text-md-end">
+<select class="form-select w-auto d-inline">
+<option>All Filters</option>
+<option>1 Bedroom</option>
+<option>2 Bedroom</option>
+<option>3 Bedroom</option>
+</select>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Rental Grid -->
+<section class="container py-5">
+<div class="row g-4">
+
+<div class="col-lg-3 col-md-6">
+<div class="card property-card">
+<img src="CSS/IMAGES/rent (1).jpg" class="card-img-top" height="350px;">
+<div class="card-body">
+<h6>Cozy Apartment Downtown</h6>
+<p class="text-success fw-bold">₹1,200 / month</p>
+<p>2 Beds • 2 Baths • 1100 sq ft</p>
+</div>
+</div>
+</div>
+
+<div class="col-lg-3 col-md-6">
+<div class="card property-card">
+<img src="CSS/IMAGES/rent (2).jpg" class="card-img-top" height="350px;">
+<div class="card-body">
+<h6>Modern Loft City View</h6>
+<p class="text-success fw-bold">₹1,850 / month</p>
+<p>1 Bed • 1 Bath • 900 sq ft</p>
+</div>
+</div>
+</div>
+
+<div class="col-lg-3 col-md-6">
+<div class="card property-card">
+<img src="CSS/IMAGES/rent (3).jpg" class="card-img-top" height="350px;">
+<div class="card-body">
+<h6>Spacious Suburban House</h6>
+<p class="text-success fw-bold">₹2,500 / month</p>
+<p>3 Beds • 3 Baths • 2100 sq ft</p>
+</div>
+</div>
+</div>
+
+<div class="col-lg-3 col-md-6">
+<div class="card property-card">
+<img src="CSS/IMAGES/rent (4).jpg" class="card-img-top" height="350px;">
+<div class="card-body">
+<h6>Luxury Condo with Balcony</h6>
+<p class="text-success fw-bold">₹1,950 / month</p>
+<p>2 Beds • 2 Baths • 1500 sq ft</p>
+</div>
+</div>
+</div>
+
+</div>
+
+<!-- Pagination -->
+<nav class="mt-5">
+<ul class="pagination justify-content-center">
+<li class="page-item disabled"><a class="page-link" href="#">«</a></li>
+<li class="page-item active"><a class="page-link" href="#">1</a></li>
+<li class="page-item"><a class="page-link" href="#">2</a></li>
+<li class="page-item"><a class="page-link" href="#">3</a></li>
+<li class="page-item"><a class="page-link" href="#">»</a></li>
+</ul>
+</nav>
+
+</section>
+
+<footer class="bg-dark text-white text-center py-4">
+<p>© 2026 FindHome. All rights reserved.</p>
+</footer>
+<script src="CSS/JAVASCRIPT/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
